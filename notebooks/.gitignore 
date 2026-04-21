@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.ipynb_checkpoints/
+ 
+# Entornos virtuales
+venv/
+env/
+.env
+ 
+# VS Code
+.vscode/
+ 
+# Sistema operativo
+.DS_Store        # Mac
+Thumbs.db        # Windows
+ 
+# Datos (opcional — comenta estas líneas si quieres subir los CSVs)
+# data/raw/
+# data/processed/
+ 
